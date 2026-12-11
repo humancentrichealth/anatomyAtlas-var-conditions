@@ -1,0 +1,9 @@
+{
+  "job": "VAR-CONDITIONS",
+  "assetId": "urn:qualia:anatomy:medical-atlas:variant:adult-reference:adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Three native fixtures show renal arterial stenosis, partial duct obstruction by a retained calculus with upstream dilation, and an encapsulated serous cyst with a displacement comparison.",
+  "openScope": "Clinical calibration, flow outcomes and tissue-remodelling dynamics remain open.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2"
+}

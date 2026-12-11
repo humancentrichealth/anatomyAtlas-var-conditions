@@ -1,0 +1,906 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2",
+  "handoff_bytes": 44129,
+  "handoff_sha256": "df4c072bee888a35c02c75718872a3ee1a7d02d116cb444c600dc752d86b67fc",
+  "checked_at": "2026-11-29T12:01:55.483787+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\author.py",
+      "bytes": 71526,
+      "sha256": "79a2048c9b0d4ea28e2af9feba17a353d7968f8a9d056cef01f982cdf55c675f",
+      "claimed": "79a2048c9b0d4ea28e2af9feba17a353d7968f8a9d056cef01f982cdf55c675f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 710464,
+      "sha256": "7eca3c0cb094f75213e8b7df857f470af072da064428923c546eec60c69be3fc",
+      "claimed": "7eca3c0cb094f75213e8b7df857f470af072da064428923c546eec60c69be3fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.sdfb",
+      "bytes": 498880,
+      "sha256": "809d5dc3ec2dc525ab2c87dc2bec59df7bbd8b89282d30aceebde94a6882c23c",
+      "claimed": "809d5dc3ec2dc525ab2c87dc2bec59df7bbd8b89282d30aceebde94a6882c23c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.hmc",
+      "bytes": 10877484,
+      "sha256": "8c25c5e41898ed072f2a087337895d9a2783d79eec4aa817121acb6f434895fe",
+      "claimed": "8c25c5e41898ed072f2a087337895d9a2783d79eec4aa817121acb6f434895fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.hmc",
+      "bytes": 10877484,
+      "sha256": "8c25c5e41898ed072f2a087337895d9a2783d79eec4aa817121acb6f434895fe",
+      "claimed": "8c25c5e41898ed072f2a087337895d9a2783d79eec4aa817121acb6f434895fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\native-verify.log",
+      "bytes": 5325,
+      "sha256": "abdc099165e3da752a4c73a52aac7524415804c5f7716d54d4eb1deffa8e380f",
+      "claimed": "abdc099165e3da752a4c73a52aac7524415804c5f7716d54d4eb1deffa8e380f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\verification.json",
+      "bytes": 15924,
+      "sha256": "6a8fc4afd16c19aa019f2d8d1440e042b2a9e117fadb21c5791f72dc52427d9c",
+      "claimed": "6a8fc4afd16c19aa019f2d8d1440e042b2a9e117fadb21c5791f72dc52427d9c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe-b\\source.vibe",
+      "bytes": 216375,
+      "sha256": "aaa9621853239f742978a79a56567ee5aa70af7c7f41a4310233cd362c45e570",
+      "claimed": "aaa9621853239f742978a79a56567ee5aa70af7c7f41a4310233cd362c45e570"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe-b\\topology.json",
+      "bytes": 2365,
+      "sha256": "fa45aaab3161e2b11b2639eb4ff6328872d518a79ade6954a851c967041fe47e",
+      "claimed": "fa45aaab3161e2b11b2639eb4ff6328872d518a79ade6954a851c967041fe47e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe-b\\export\\anatomy.10d",
+      "bytes": 207936,
+      "sha256": "d5aa840c3cb7fddc918186970769e4525c991b6ee7525aeae15c9296a7e6e811",
+      "claimed": "d5aa840c3cb7fddc918186970769e4525c991b6ee7525aeae15c9296a7e6e811"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe-b\\export\\triangle-crossings.json",
+      "bytes": 374,
+      "sha256": "2570ed07e3ad2602cc3ea9b2de28907c469e6226c2333a3b626208f361100526",
+      "claimed": "2570ed07e3ad2602cc3ea9b2de28907c469e6226c2333a3b626208f361100526"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\source.vibe",
+      "bytes": 189934,
+      "sha256": "d9b4809910aadc73f76ff19c87fbac3c78a8b544a6239699444c6248989c4db7",
+      "claimed": "d9b4809910aadc73f76ff19c87fbac3c78a8b544a6239699444c6248989c4db7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\element.n3",
+      "bytes": 33095,
+      "sha256": "43125e98bee364cdc1e045cf5767a1b430f7465e6de7f1e23f0dd5b828721e92",
+      "claimed": "43125e98bee364cdc1e045cf5767a1b430f7465e6de7f1e23f0dd5b828721e92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\element.q42",
+      "bytes": 8351,
+      "sha256": "8e6f86562b439444019938e47cab093dfaecba872d77c2f68112786e9fa1207e",
+      "claimed": "8e6f86562b439444019938e47cab093dfaecba872d77c2f68112786e9fa1207e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "c25d73f7dd8402518aa1b373ce421875c55df185526b68a6f01de6760cc00449",
+      "claimed": "c25d73f7dd8402518aa1b373ce421875c55df185526b68a6f01de6760cc00449"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\element.shacl.ttl",
+      "bytes": 1213,
+      "sha256": "453d1817e180c3a05e8d0674da1d2d2b056d4579c1d322965fbe14454a6db998",
+      "claimed": "453d1817e180c3a05e8d0674da1d2d2b056d4579c1d322965fbe14454a6db998"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\element.shex",
+      "bytes": 488,
+      "sha256": "bca2d6bd763d8d7e6f69a23b0315bc5cc95f287791bd7a92cce888425118b814",
+      "claimed": "bca2d6bd763d8d7e6f69a23b0315bc5cc95f287791bd7a92cce888425118b814"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\authorship.n3",
+      "bytes": 753,
+      "sha256": "e283c664e9b096987cdd5e598485ef1a91516855a07fb15b1c01cea46d313415",
+      "claimed": "e283c664e9b096987cdd5e598485ef1a91516855a07fb15b1c01cea46d313415"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\partonomy-rules.n3",
+      "bytes": 624,
+      "sha256": "3e4f408cf48fc9f1806642895a1d6560c3fa3bb9f3310e9cd43f4eb03e7558f1",
+      "claimed": "3e4f408cf48fc9f1806642895a1d6560c3fa3bb9f3310e9cd43f4eb03e7558f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\manifest.q42.yaml",
+      "bytes": 3955,
+      "sha256": "46b2626c03a23a532f4b850bee3ae4323a0c0b87f38255b5568f4b7c18fc63b6",
+      "claimed": "46b2626c03a23a532f4b850bee3ae4323a0c0b87f38255b5568f4b7c18fc63b6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\species.md",
+      "bytes": 2158,
+      "sha256": "8db72d2f7cee64531081a5fb849672ffba72dd83605f1f3fdbbe52e92722f2dd",
+      "claimed": "8db72d2f7cee64531081a5fb849672ffba72dd83605f1f3fdbbe52e92722f2dd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\semantic-parity.json",
+      "bytes": 162580,
+      "sha256": "4b2f29dccd67ecde2a1844205272e390ecdc2df679dbb1e86457acfb7644f4f7",
+      "claimed": "4b2f29dccd67ecde2a1844205272e390ecdc2df679dbb1e86457acfb7644f4f7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\source-register.json",
+      "bytes": 3219,
+      "sha256": "fe315b48905c376f80ac4802bfca7205190cb57c950c337ef32ba5dc87a59d95",
+      "claimed": "fe315b48905c376f80ac4802bfca7205190cb57c950c337ef32ba5dc87a59d95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\source.vibe",
+      "bytes": 3110,
+      "sha256": "5320975d1c7ab765fedc9563c992a197b0205266adb3a884a1b05ac39f9b5840",
+      "claimed": "5320975d1c7ab765fedc9563c992a197b0205266adb3a884a1b05ac39f9b5840"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\native-model-validation.json",
+      "bytes": 7715,
+      "sha256": "bae82ac90b5c74b70055f8e23c6d3e8cce631def5756b68b4d22e285604ee710",
+      "claimed": "bae82ac90b5c74b70055f8e23c6d3e8cce631def5756b68b4d22e285604ee710"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 1743,
+      "sha256": "913cff8f3a5909d652378a9e3b48c54cad4d108964eed8f3da0819a528632409",
+      "claimed": "913cff8f3a5909d652378a9e3b48c54cad4d108964eed8f3da0819a528632409"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\lesion-metrology.json",
+      "bytes": 15462,
+      "sha256": "cfc1cf9c280ec55bcfdeb5d847fcbdbd317282232bae8cd9b60a4fd97d1a0a6d",
+      "claimed": "cfc1cf9c280ec55bcfdeb5d847fcbdbd317282232bae8cd9b60a4fd97d1a0a6d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\native-field-metrology-0.json",
+      "bytes": 1658,
+      "sha256": "e8ba232dd30013a0c81d7d21c27e1cb10eede0a5d7d7c1ce9a5c86eaf968ab41",
+      "claimed": "e8ba232dd30013a0c81d7d21c27e1cb10eede0a5d7d7c1ce9a5c86eaf968ab41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\native-field-metrology-1.json",
+      "bytes": 1613,
+      "sha256": "d7827b1f420abcc2af8375f7c3f3c1e271b34d0387d30efed09167d52537e48f",
+      "claimed": "d7827b1f420abcc2af8375f7c3f3c1e271b34d0387d30efed09167d52537e48f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\native-field-metrology-2.json",
+      "bytes": 1643,
+      "sha256": "d5301ebf15fb6520d152031acbdecd118364e3c7efe2210e77bb9d73ad0e5f91",
+      "claimed": "d5301ebf15fb6520d152031acbdecd118364e3c7efe2210e77bb9d73ad0e5f91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 288808,
+      "sha256": "f0aa66430d7716686db7168e74a08791d7fe784de983ff92cc442bbc8104ed06",
+      "claimed": "f0aa66430d7716686db7168e74a08791d7fe784de983ff92cc442bbc8104ed06"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 244717,
+      "sha256": "0f8fc2facae4d09f5174a668a818cf6be06755ad6507849366dfed79d3652e38",
+      "claimed": "0f8fc2facae4d09f5174a668a818cf6be06755ad6507849366dfed79d3652e38"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 286934,
+      "sha256": "186073707644ce8702e395c768ea54a9d3eb9d94455a6e76796187d811f7269c",
+      "claimed": "186073707644ce8702e395c768ea54a9d3eb9d94455a6e76796187d811f7269c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\arterial-stenotic-residual-cast\\front-view-assumed.png",
+      "bytes": 338851,
+      "sha256": "a7a382da81a4aaf7804032bdd7bd2490a2734178125cfedf6e1bb37c20c4fade",
+      "claimed": "a7a382da81a4aaf7804032bdd7bd2490a2734178125cfedf6e1bb37c20c4fade"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\arterial-stenotic-residual-cast\\side-view-assumed.png",
+      "bytes": 272528,
+      "sha256": "d3cf557dbbd7833cb49f2c1fcd930c1db457434de998021126c4c1fbbdcafc12",
+      "claimed": "d3cf557dbbd7833cb49f2c1fcd930c1db457434de998021126c4c1fbbdcafc12"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\arterial-stenotic-residual-cast\\three-quarter-view-assumed.png",
+      "bytes": 320936,
+      "sha256": "f55f31184227e53a79f56c954bad4ea960e5ea11490ed82806ba3f1b4e4a4f41",
+      "claimed": "f55f31184227e53a79f56c954bad4ea960e5ea11490ed82806ba3f1b4e4a4f41"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\biliary-outer-lumen-envelope\\front-view-assumed.png",
+      "bytes": 250391,
+      "sha256": "6b9fab13dfe68379de04480ca298f5bdd1b1b9e49dfd99b9d63b5651ebb56fd1",
+      "claimed": "6b9fab13dfe68379de04480ca298f5bdd1b1b9e49dfd99b9d63b5651ebb56fd1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\biliary-outer-lumen-envelope\\side-view-assumed.png",
+      "bytes": 281845,
+      "sha256": "da943076e4d06b5e793355c6bf1430881015a114a0283d698a9432ef3c6a6c3b",
+      "claimed": "da943076e4d06b5e793355c6bf1430881015a114a0283d698a9432ef3c6a6c3b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\biliary-outer-lumen-envelope\\three-quarter-view-assumed.png",
+      "bytes": 291359,
+      "sha256": "eeadee77d746a8c4e9921d0b851a8d55d0d8b50c02317ccaa3cbba07075427ad",
+      "claimed": "eeadee77d746a8c4e9921d0b851a8d55d0d8b50c02317ccaa3cbba07075427ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\calculus-isolated\\front-view-assumed.png",
+      "bytes": 178638,
+      "sha256": "456457d8900d292d4ff61345ba6772fb455f4ac32d4268a77ce9caec4a73e750",
+      "claimed": "456457d8900d292d4ff61345ba6772fb455f4ac32d4268a77ce9caec4a73e750"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\calculus-isolated\\side-view-assumed.png",
+      "bytes": 167657,
+      "sha256": "ef0af56c7386bec34fc21aaf4ad3823b428b3a689155a204df9ee469dd979c5a",
+      "claimed": "ef0af56c7386bec34fc21aaf4ad3823b428b3a689155a204df9ee469dd979c5a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\calculus-isolated\\three-quarter-view-assumed.png",
+      "bytes": 137894,
+      "sha256": "3c32107b5a29a9dd840ca8f9653e57caa61cfc1718d70cdfb10d5c001e907f28",
+      "claimed": "3c32107b5a29a9dd840ca8f9653e57caa61cfc1718d70cdfb10d5c001e907f28"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\displaced-host-envelope\\front-view-assumed.png",
+      "bytes": 368159,
+      "sha256": "673280de62da2dad7432d6f836c02157e823dcd5643ac733a0b23b8d041b5703",
+      "claimed": "673280de62da2dad7432d6f836c02157e823dcd5643ac733a0b23b8d041b5703"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\displaced-host-envelope\\side-view-assumed.png",
+      "bytes": 252300,
+      "sha256": "1603fe2825d8f91efd38152b3b4d5d7b06496517681887ac383ac1d085d60de7",
+      "claimed": "1603fe2825d8f91efd38152b3b4d5d7b06496517681887ac383ac1d085d60de7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\displaced-host-envelope\\three-quarter-view-assumed.png",
+      "bytes": 332125,
+      "sha256": "694065f5a35f057bc103af610531cdaed2dcc66d373ce5f2c56c4041e7b76151",
+      "claimed": "694065f5a35f057bc103af610531cdaed2dcc66d373ce5f2c56c4041e7b76151"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\serous-fluid-cast\\front-view-assumed.png",
+      "bytes": 299738,
+      "sha256": "de3c66ef405f47ed8272b8127e1945ae9f71b201b04110ff83a24b9e51b923c8",
+      "claimed": "de3c66ef405f47ed8272b8127e1945ae9f71b201b04110ff83a24b9e51b923c8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\serous-fluid-cast\\side-view-assumed.png",
+      "bytes": 249716,
+      "sha256": "83734ff77c62f47c8bfe2bb461ec9be8d951931d7526ea546467b1fc31456a81",
+      "claimed": "83734ff77c62f47c8bfe2bb461ec9be8d951931d7526ea546467b1fc31456a81"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\serous-fluid-cast\\three-quarter-view-assumed.png",
+      "bytes": 303585,
+      "sha256": "10772a528b212517b0f216148099ab0c994746f9e7e2e185a0731c951dac2f95",
+      "claimed": "10772a528b212517b0f216148099ab0c994746f9e7e2e185a0731c951dac2f95"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\unexpanded-host-control\\front-view-assumed.png",
+      "bytes": 350088,
+      "sha256": "a251bd93a1bde31ecf18ab87d3e1d3a845c89ed4928081064306b6dce327e0bf",
+      "claimed": "a251bd93a1bde31ecf18ab87d3e1d3a845c89ed4928081064306b6dce327e0bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\unexpanded-host-control\\side-view-assumed.png",
+      "bytes": 265450,
+      "sha256": "2b991bede948dd4ca7ce8a321122e20b3e34ff9e75141f300d4f9fad59667c46",
+      "claimed": "2b991bede948dd4ca7ce8a321122e20b3e34ff9e75141f300d4f9fad59667c46"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\unexpanded-host-control\\three-quarter-view-assumed.png",
+      "bytes": 317865,
+      "sha256": "cf9013eba3e90d574802a40d90511a08a9baa82353787c985bf99af5d856abc2",
+      "claimed": "cf9013eba3e90d574802a40d90511a08a9baa82353787c985bf99af5d856abc2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046",
+      "claimed": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad",
+      "claimed": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e",
+      "claimed": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132",
+      "claimed": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ca9554d93f5d4da17e08a2c1ffedf7a47b9e76deca70bbc198f8692865d8c066",
+      "claimed": "ca9554d93f5d4da17e08a2c1ffedf7a47b9e76deca70bbc198f8692865d8c066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f",
+      "claimed": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-details\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516",
+      "claimed": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\stenotic-arterial-residual-lumen\\source.vibe",
+      "bytes": 219596,
+      "sha256": "99c8ed58d7a565d995bda094765666790b49ff9c233eef8519a896b53ec1672c",
+      "claimed": "99c8ed58d7a565d995bda094765666790b49ff9c233eef8519a896b53ec1672c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\obstructed-precalculous-ductal-lumen\\source.vibe",
+      "bytes": 217234,
+      "sha256": "3c78daee77110454105afd2d6d83842385f5a9a02bd7fe8437fbb1e4c76eda33",
+      "claimed": "3c78daee77110454105afd2d6d83842385f5a9a02bd7fe8437fbb1e4c76eda33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\encapsulated-serous-cyst-cavity\\source.vibe",
+      "bytes": 217229,
+      "sha256": "3ea8df7fb38aed135590552bd946ccc3d9c5f2877681486b56412dfd6c559be8",
+      "claimed": "3ea8df7fb38aed135590552bd946ccc3d9c5f2877681486b56412dfd6c559be8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\stenotic-arterial-residual-lumen.10d",
+      "bytes": 707840,
+      "sha256": "08b15dafe740f6db52ecf69652dbc455f17a3872705bb0339efd5fe4820086d6",
+      "claimed": "08b15dafe740f6db52ecf69652dbc455f17a3872705bb0339efd5fe4820086d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\stenotic-arterial-residual-lumen.sdfb",
+      "bytes": 498880,
+      "sha256": "809d5dc3ec2dc525ab2c87dc2bec59df7bbd8b89282d30aceebde94a6882c23c",
+      "claimed": "809d5dc3ec2dc525ab2c87dc2bec59df7bbd8b89282d30aceebde94a6882c23c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\sections\\longitudinal-arterial-stenosis.json",
+      "bytes": 1345,
+      "sha256": "a3055e715f664e9c7d5dca76aa8b5e37b6fac7c4e9efe1ebddd5b242d0ea2526",
+      "claimed": "a3055e715f664e9c7d5dca76aa8b5e37b6fac7c4e9efe1ebddd5b242d0ea2526"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\obstructed-precalculous-ductal-lumen.10d",
+      "bytes": 571904,
+      "sha256": "af4e847af71fd6d58c8d7071dfd4c668b9a6dbe593556bebe49aaedfb93e7112",
+      "claimed": "af4e847af71fd6d58c8d7071dfd4c668b9a6dbe593556bebe49aaedfb93e7112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\obstructed-precalculous-ductal-lumen.sdfb",
+      "bytes": 362944,
+      "sha256": "2d0edb1411a6a69f2c8a7b3cac09a8045df162aeadb1b9e22e89cdb83d44fad6",
+      "claimed": "2d0edb1411a6a69f2c8a7b3cac09a8045df162aeadb1b9e22e89cdb83d44fad6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "ce0238c2f83599b1fe23b997f8d4e95d6de5c3d85dfae7d1a1cb50556f2119c2",
+      "claimed": "ce0238c2f83599b1fe23b997f8d4e95d6de5c3d85dfae7d1a1cb50556f2119c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\encapsulated-serous-cyst-cavity.10d",
+      "bytes": 494720,
+      "sha256": "a08cde777e6be95f01d4e6fb227aab5bbf336fde7f5049bc57fbebe8fc67a455",
+      "claimed": "a08cde777e6be95f01d4e6fb227aab5bbf336fde7f5049bc57fbebe8fc67a455"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\registered-sources\\encapsulated-serous-cyst-cavity.sdfb",
+      "bytes": 285760,
+      "sha256": "1dccee6ca015de1bc441fef8d5a7b37a839fa7ce532012918722e88533df77b0",
+      "claimed": "1dccee6ca015de1bc441fef8d5a7b37a839fa7ce532012918722e88533df77b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\sections\\axial-displace-only-cyst.json",
+      "bytes": 1344,
+      "sha256": "e43115f10df3f04ea141ef64dafbef5d6a23d6ed6c5340dba34b5460dba2b33f",
+      "claimed": "e43115f10df3f04ea141ef64dafbef5d6a23d6ed6c5340dba34b5460dba2b33f"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.hmc",
+      "bytes": 8550949,
+      "sha256": "b15c7ce4b070e0c49c28871b60879401a149e7d116d8b733fbcb23d30b4f540e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe\\source-leaf.hmc",
+      "bytes": 435500,
+      "sha256": "2695d8c3911adbf15b715ca80cc3e8e00fe2ffaeaa2399567bdbaef773f86193"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe-b\\source-leaf.hmc",
+      "bytes": 435497,
+      "sha256": "154e11913d8ee99a2744b58aa7819c011b12e2684d2187bbed707a63e539b9c5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\source-leaf.hmc",
+      "bytes": 440613,
+      "sha256": "2c20abbca816567158ec609a85b7d71a8e9f533a9b0493143e45aa61c629c92a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\source-leaf.hmc",
+      "bytes": 440612,
+      "sha256": "3981c67023154abb514d103fc9e9c8970ad948e0c3c53a848971c2e2279fc281"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\encapsulated-serous-cyst-cavity\\source-leaf.hmc",
+      "bytes": 1017838,
+      "sha256": "eb21d4397463d7fcfd264afaee8afa8da87b67664ba5cc96f60187861d17d735"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\obstructed-precalculous-ductal-lumen\\source-leaf.hmc",
+      "bytes": 1173480,
+      "sha256": "9261d4a974103b92a3b5e82c5aab914f11ccca241bb7b24e3376534b56729384"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\stenotic-arterial-residual-lumen\\source-leaf.hmc",
+      "bytes": 2661697,
+      "sha256": "e87ee0afea35f6084c2549aeb6b93288bbe0bbfb0c39ef1df93badc90172bfb9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\encapsulated-serous-cyst-cavity\\source-leaf.hmc",
+      "bytes": 1017836,
+      "sha256": "1364e7b771c433231ab8011e86f2ae605fadd5477f0c82f184a148a724d2fa37"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\obstructed-precalculous-ductal-lumen\\source-leaf.hmc",
+      "bytes": 1173488,
+      "sha256": "dd5cd0767eb44d2e2b04782ea43ba0a4dc9a01d8e9bd0e47a4e86bf44c84ee4a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\stenotic-arterial-residual-lumen\\source-leaf.hmc",
+      "bytes": 2657602,
+      "sha256": "8fa258deb0dcec8f43ad18047c9a56b644f89deeaf2a5810fcbd1e4fd1a364a5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic-b\\stenotic-arterial-residual-lumen\\source-leaf.hmc",
+      "bytes": 1498428,
+      "sha256": "5f32f41b6572919e1d98f2fc8095e922a6bdaf4a14363d530d28d907d6e85a99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\encapsulated-serous-cyst-cavity\\source-leaf.hmc",
+      "bytes": 747499,
+      "sha256": "096ad7b961e8adcf4e1aee6ead34bb9ade8724d567db343ce4bb1c8efc457cf5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\obstructed-precalculous-ductal-lumen\\source-leaf.hmc",
+      "bytes": 747499,
+      "sha256": "2ce349ea61bb6856c45c22682dae89007c9b55e44c7f0a3b64947c9af2f65766"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\stenotic-arterial-residual-lumen\\source-leaf.hmc",
+      "bytes": 1498422,
+      "sha256": "71a248d19ac7cdd7cc0f549841d274a2673176b9052a94f230fdc75da00fe0b3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.hmc",
+      "bytes": 8550949,
+      "sha256": "b15c7ce4b070e0c49c28871b60879401a149e7d116d8b733fbcb23d30b4f540e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\stenotic-arterial-residual-lumen\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 710464,
+      "sha256": "7eca3c0cb094f75213e8b7df857f470af072da064428923c546eec60c69be3fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\stenotic-arterial-residual-lumen\\export\\wall-source.10d",
+      "bytes": 707840,
+      "sha256": "08b15dafe740f6db52ecf69652dbc455f17a3872705bb0339efd5fe4820086d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\obstructed-precalculous-ductal-lumen\\export\\wall-source.10d",
+      "bytes": 571904,
+      "sha256": "af4e847af71fd6d58c8d7071dfd4c668b9a6dbe593556bebe49aaedfb93e7112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\encapsulated-serous-cyst-cavity\\export\\wall-source.10d",
+      "bytes": 494720,
+      "sha256": "a08cde777e6be95f01d4e6fb227aab5bbf336fde7f5049bc57fbebe8fc67a455"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\stenotic-arterial-residual-lumen\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 708032,
+      "sha256": "9ca4f744949bba37b6270338628a7aa0d59f3c81f037f3e46fc6497796e78be8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\stenotic-arterial-residual-lumen\\export\\wall-source.10d",
+      "bytes": 705408,
+      "sha256": "f1657d3baa261a7408bc7900c956edf8712a812dbb048f6a04de5d0bfcd24589"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\obstructed-precalculous-ductal-lumen\\export\\wall-source.10d",
+      "bytes": 571776,
+      "sha256": "7cf0d6358ebc440155178a64d9d8bed08b4bd49056249a9a5cd10d5ce37c88c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\encapsulated-serous-cyst-cavity\\export\\wall-source.10d",
+      "bytes": 494592,
+      "sha256": "ba62932119e1a67bce017965874ec7b369ef76ed8ed329c43055694b79ad885b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic-b\\stenotic-arterial-residual-lumen\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 420160,
+      "sha256": "1d1a41029dfb24ee25d24d246b8afe9d5f9c5bbbe06caad1db173ff939423f07"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic-b\\stenotic-arterial-residual-lumen\\export\\wall-source.10d",
+      "bytes": 417536,
+      "sha256": "012c22813565f333033022c8b85b90768bbb864fb3906049326c94c98ba0091f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\stenotic-arterial-residual-lumen\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 420032,
+      "sha256": "cf230c22076723fbe9e6c023255e8cc520cc2486a334c31e8a487b35f0795a52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\stenotic-arterial-residual-lumen\\export\\wall-source.10d",
+      "bytes": 417408,
+      "sha256": "68bc4ab9408f59817c9a8d3c1f624b25cedbed8ac0c170b565b56f884f636854"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\obstructed-precalculous-ductal-lumen\\export\\wall-source.10d",
+      "bytes": 357504,
+      "sha256": "9927302270c9d83108f64537273692b27ead123eeabde21eec19694999b043b8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\encapsulated-serous-cyst-cavity\\export\\wall-source.10d",
+      "bytes": 357504,
+      "sha256": "23400bc3a99d16dd520ad5ce857a2d63366ad4562995ef510c8942c1c76d0a60"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ca9554d93f5d4da17e08a2c1ffedf7a47b9e76deca70bbc198f8692865d8c066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls-b\\export\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ee655a0e94515b43648a5487f92e56afedff828a2d7d940372f315e4cbdcb0d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\registered-controls\\export\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\geometry-probe\\export\\anatomy.10d",
+      "bytes": 207808,
+      "sha256": "7ff1fee05cbd1d9a31317a903e75b8ca48ac3907975d381ffedf13c387686248"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 710464,
+      "sha256": "7eca3c0cb094f75213e8b7df857f470af072da064428923c546eec60c69be3fc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ca9554d93f5d4da17e08a2c1ffedf7a47b9e76deca70bbc198f8692865d8c066"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-details\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-sources\\encapsulated-serous-cyst-cavity.10d",
+      "bytes": 494720,
+      "sha256": "a08cde777e6be95f01d4e6fb227aab5bbf336fde7f5049bc57fbebe8fc67a455"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-sources\\obstructed-precalculous-ductal-lumen.10d",
+      "bytes": 571904,
+      "sha256": "af4e847af71fd6d58c8d7071dfd4c668b9a6dbe593556bebe49aaedfb93e7112"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\registered-sources\\stenotic-arterial-residual-lumen.10d",
+      "bytes": 707840,
+      "sha256": "08b15dafe740f6db52ecf69652dbc455f17a3872705bb0339efd5fe4820086d6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 420032,
+      "sha256": "cf230c22076723fbe9e6c023255e8cc520cc2486a334c31e8a487b35f0795a52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.10d",
+      "bytes": 420032,
+      "sha256": "cf230c22076723fbe9e6c023255e8cc520cc2486a334c31e8a487b35f0795a52"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ee655a0e94515b43648a5487f92e56afedff828a2d7d940372f315e4cbdcb0d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-details\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-sources\\encapsulated-serous-cyst-cavity.10d",
+      "bytes": 494592,
+      "sha256": "ba62932119e1a67bce017965874ec7b369ef76ed8ed329c43055694b79ad885b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-sources\\obstructed-precalculous-ductal-lumen.10d",
+      "bytes": 571776,
+      "sha256": "7cf0d6358ebc440155178a64d9d8bed08b4bd49056249a9a5cd10d5ce37c88c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\registered-sources\\stenotic-arterial-residual-lumen.10d",
+      "bytes": 417408,
+      "sha256": "68bc4ab9408f59817c9a8d3c1f624b25cedbed8ac0c170b565b56f884f636854"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\arterial-normal-reference.10d",
+      "bytes": 38848,
+      "sha256": "30368258e94418f71b4766962718c81e72feaec852b56c7b5e12a6197e830046"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\arterial-stenotic-residual-cast.10d",
+      "bytes": 38848,
+      "sha256": "c5face1d89e5a7183b0eccf10d5c1b672fdb163e8fd115af3cb127ba1528d2ad"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\biliary-outer-lumen-envelope.10d",
+      "bytes": 38848,
+      "sha256": "e4b99b2c849806eb45ee4c369223ee0cb8609c277023e7d7fac14a9d29ce077e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\calculus-isolated.10d",
+      "bytes": 22720,
+      "sha256": "a594036b362537d286e875b46a25ba5ca624ff9fe2e172f5299b17b2da14c132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\displaced-host-envelope.10d",
+      "bytes": 27328,
+      "sha256": "ee655a0e94515b43648a5487f92e56afedff828a2d7d940372f315e4cbdcb0d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\serous-fluid-cast.10d",
+      "bytes": 22720,
+      "sha256": "5197d7ec70357a8982110bc063c77c9636d05f8970b00e3cc34dcc3b7c9c973f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-details\\unexpanded-host-control.10d",
+      "bytes": 27328,
+      "sha256": "28f5053098ddd50e184b5758336d8a9dfe059e0929da1a5de7761cb38763b516"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-sources\\encapsulated-serous-cyst-cavity.10d",
+      "bytes": 494592,
+      "sha256": "ba62932119e1a67bce017965874ec7b369ef76ed8ed329c43055694b79ad885b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-sources\\obstructed-precalculous-ductal-lumen.10d",
+      "bytes": 571776,
+      "sha256": "7cf0d6358ebc440155178a64d9d8bed08b4bd49056249a9a5cd10d5ce37c88c6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\registered-sources\\stenotic-arterial-residual-lumen.10d",
+      "bytes": 417408,
+      "sha256": "68bc4ab9408f59817c9a8d3c1f624b25cedbed8ac0c170b565b56f884f636854"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "3434ac8ddae06d79771c78c92d028bc7a523920c555a668b60d71ba637ce6109"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\element.q42",
+      "bytes": 8351,
+      "sha256": "af7fd824cd30acd47d147b591cd44d48c33b40f15d3d3a5489a3cb02f4574d78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\semantics\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "c25d73f7dd8402518aa1b373ce421875c55df185526b68a6f01de6760cc00449"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\semantics\\element.q42",
+      "bytes": 8351,
+      "sha256": "8e6f86562b439444019938e47cab093dfaecba872d77c2f68112786e9fa1207e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\semantics\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "c25d73f7dd8402518aa1b373ce421875c55df185526b68a6f01de6760cc00449"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\export\\semantics\\element.q42",
+      "bytes": 8351,
+      "sha256": "8e6f86562b439444019938e47cab093dfaecba872d77c2f68112786e9fa1207e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\semantics\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "3434ac8ddae06d79771c78c92d028bc7a523920c555a668b60d71ba637ce6109"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\semantics\\element.q42",
+      "bytes": 8351,
+      "sha256": "af7fd824cd30acd47d147b591cd44d48c33b40f15d3d3a5489a3cb02f4574d78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\semantics\\adult-renal-arterial-stenosis-choledocholithiasis-ductal-obstruction-and-encapsulated-serous-cyst-comparison-skl2.q42",
+      "bytes": 8351,
+      "sha256": "3434ac8ddae06d79771c78c92d028bc7a523920c555a668b60d71ba637ce6109"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\semantics\\element.q42",
+      "bytes": 8351,
+      "sha256": "af7fd824cd30acd47d147b591cd44d48c33b40f15d3d3a5489a3cb02f4574d78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined-b\\obstructed-precalculous-ductal-lumen\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "ce0238c2f83599b1fe23b997f8d4e95d6de5c3d85dfae7d1a1cb50556f2119c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-refined\\obstructed-precalculous-ductal-lumen\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "9b8b059f2c28c69edb44091b572fc31cd2a6e25ff03737ff44dae2e5391d095b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\signed-basic\\obstructed-precalculous-ductal-lumen\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1342,
+      "sha256": "9f7468ec7f7d635e795eaa35357b7f6e9af11d29dadf3b772b0392e4325db70d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\canonical\\strict\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "ce0238c2f83599b1fe23b997f8d4e95d6de5c3d85dfae7d1a1cb50556f2119c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\strict\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "9b8b059f2c28c69edb44091b572fc31cd2a6e25ff03737ff44dae2e5391d095b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave66\\var-conditions-comparison-r2\\attempt-a-cyst-wall-leak\\export\\sections\\coronal-calculous-duct.json",
+      "bytes": 1350,
+      "sha256": "9b8b059f2c28c69edb44091b572fc31cd2a6e25ff03737ff44dae2e5391d095b"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}
